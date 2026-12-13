@@ -34,16 +34,20 @@
     },
     "ShowInMenu": true
   },
-  {
-    "name": "NPV Tunnel",
-    "image": "https://raw.githubusercontent.com/amir3dmax/public-assets/main/images/npv-tunnel.webp.jpg",
-    "os": ["iOS", "Android"],
-    "downloadLinks": {
-      "iOS": "https://apps.apple.com/us/app/npv-tunnel/id1629465476",
-      "Android": "https://play.google.com/store/apps/details?id=com.napsternetlabs.napsternetv"
-    },
-    "ShowInMenu": true
+{
+  "name": "Happ-Proxy",
+  "urlScheme": "happ://add/",
+  "image": "https://raw.githubusercontent.com/amir3dmax/public-assets/main/images/Hap-proxy.webp.jpg",
+  "link": "happ://add/{url}",
+  "os": ["iOS", "Android", "Windows"],
+  "downloadLinks": {
+    "iOS": "https://apps.apple.com/us/app/happ-proxy-utility/id6504287215?platform=iphone",
+    "Android": "https://play.google.com/store/apps/details?id=com.app.happy.vpn.secure.proxy&hl=fa",
+    "Windows": "https://github.com/Happ-proxy/happ-desktop/releases/latest/download/setup-Happ.x64.exe"
   },
+  "ShowInMenu": true
+}
+
   {
     "name": "V2rayN",
     "urlScheme": "v2rayng://install-config",
