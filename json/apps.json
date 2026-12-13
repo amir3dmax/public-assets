@@ -48,6 +48,15 @@
     "ShowInMenu": true
   },
   {
+  "name": "NPV-Tunnel",
+  "os": ["iOS", "Android"],
+  "downloadLinks": {
+    "iOS": "https://apps.apple.com/us/app/napsternetv/id1629465476",
+    "Android": "https://play.google.com/store/apps/details?id=com.napsternetlabs.napsternetv"
+  },
+  "ShowInMenu": false
+},
+  {
     "name": "V2rayN",
     "urlScheme": "v2rayng://install-config",
     "image": "https://fa.v2rayn.org/wp-content/uploads/2024/01/favicon.png",
