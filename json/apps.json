@@ -46,8 +46,7 @@
     "Windows": "https://github.com/Happ-proxy/happ-desktop/releases/latest/download/setup-Happ.x64.exe"
   },
   "ShowInMenu": true
-}
-
+},
   {
     "name": "V2rayN",
     "urlScheme": "v2rayng://install-config",
