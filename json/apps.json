@@ -1,6 +1,16 @@
 
 [
   {
+  "name": "NPV Tunnel",
+  "image": "https://raw.githubusercontent.com/amir3dmax/public-assets/main/images/npv-tunnel.webp.jpg",
+  "os": ["iOS", "Android"],
+  "downloadLinks": {
+    "iOS": "https://apps.apple.com/us/app/npv-tunnel/id1629465476",
+    "Android": "https://play.google.com/store/apps/details?id=com.napsternetlabs.napsternetv"
+  },
+  "ShowInMenu": false
+  },
+  {
     "name": "Streisand",
     "urlScheme": "streisand://import/",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/a0/cd/83a0cd76-ef34-d890-7b44-a1a9a17041c5/AppIcon-0-0-1x_U007epad-0-0-0-0-85-220.png/512x512bb.jpg",
@@ -46,16 +56,6 @@
       "Windows": "https://github.com/Happ-proxy/happ-desktop/releases/latest/download/setup-Happ.x64.exe"
     },
     "ShowInMenu": true
-  },
-  {
-  "name": "NPV Tunnel",
-  "image": "https://raw.githubusercontent.com/amir3dmax/public-assets/main/images/npv-tunnel.webp.jpg",
-  "os": ["iOS", "Android"],
-  "downloadLinks": {
-    "iOS": "https://apps.apple.com/us/app/npv-tunnel/id1629465476",
-    "Android": "https://play.google.com/store/apps/details?id=com.napsternetlabs.napsternetv"
-  },
-  "ShowInMenu": false
   },
   {
     "name": "V2rayN",
