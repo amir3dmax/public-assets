@@ -15,12 +15,12 @@
     "name": "Instagram",
     "nameFa": "اینستاگرام",
     "logo": "https://raw.githubusercontent.com/MatinDehghanian/public-assets/refs/heads/main/icons/Instagram.png",
-    "contact_link": ""https://t.me/trade_kyc_bot"
+    "contact_link": "https://t.me/trade_kyc_bot"
   },
   {
     "name": "Phone Number",
     "nameFa": "شماره تلفن",
     "logo": "https://raw.githubusercontent.com/MatinDehghanian/public-assets/refs/heads/main/icons/Phone_iOS.png",
-    "contact_link": ""https://t.me/numberczkyc_bot"
+    "contact_link": "https://t.me/numberczkyc_bot"
   }
 ]
