@@ -45,7 +45,7 @@
     "ShowInMenu": true
   },
   {
-    "name": "Happ-Proxy پیشنهادی ✅",
+    "name": "Happ-Proxyپیشنهادی✅",
     "urlScheme": "happ://add/",
     "image": "https://raw.githubusercontent.com/amir3dmax/public-assets/main/images/Hap-proxy.webp.jpg",
     "link": "happ://add/{url}",
